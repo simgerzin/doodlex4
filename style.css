@@ -1,0 +1,328 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+section {
+    width: 100vw;
+    height: 100vh;
+    display: flex;
+    flex-direction: row;
+}
+
+a {
+    display: block;
+    height: 100%;
+}
+
+/* index */
+
+ul {
+    width: 100vw;
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    flex-wrap: wrap;
+}
+
+li {
+    list-style: none;
+}
+
+/* 그래피티(웃긴 낙서) */
+li:nth-child(1) {
+    width: 38.4vw;
+    height: 100vh;
+}
+
+/* 레터링(멋들어진 낙서) */
+li:nth-child(2) {
+    width: 29.2vw;
+    height: 100vh;
+}
+
+/* 돼지(무리 지은 낙서) */
+li:nth-child(3) {
+    width: 32.4vw;
+    height: 69.5vh;
+}
+
+/* 물고기(앳된 낙서) */
+li:nth-child(4) {
+    width: 32.4vw;
+    height: 30.5vh;
+}
+
+/* 웃긴 낙서 */
+
+.graffiti aside {
+    width: 33.3vw;
+}
+
+.graffiti a {
+    width: 33.4vw;
+}
+
+/* 앳된 낙서 */
+
+.drawing aside {
+    width: 36vw;
+}
+
+.drawing a {
+    width: 64vw;
+}
+
+/* 멋들어진 낙서 */
+
+.lettering1,
+.lettering2 {
+    flex-direction: column;
+}
+
+.lettering1 aside {
+    height: 32.4vh;
+}
+
+.lettering1 a {
+    height: 35.2vh;
+}
+
+.lettering2 aside {
+    height: 33.3vh;
+}
+
+.lettering2 a {
+    height: 33.4vh;
+}
+
+/*무리 지은 낙서*/
+
+.frame {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100vw;
+    height: 100vh;
+    object-fit: fill;
+}
+
+.pig1,
+.pig2 {
+    position: absolute;
+    top: 6.5vh;
+    left: 3.2vw;
+    width: 94.2vw;
+    height: 87.5vh;
+}
+
+.pig1 aside {
+    width: 26.1%;
+}
+
+.pig1 a {
+    width: 47.8%;
+}
+
+.pig2 aside {
+    width: 36.9%;
+}
+
+.pig2 a {
+    width: 26.2%;
+}
+
+.mo {
+    display: none;
+}
+
+@media screen and (max-aspect-ratio: 1/1) {
+
+    .pc {
+        display: none;
+    }
+
+    .mo {
+        display: block;
+    }
+
+    section {
+        flex-direction: column;
+    }
+
+    .graffiti aside,
+    .graffiti a,
+    .drawing aside,
+    .drawing a {
+        width: 100%;
+    }
+
+    li:nth-child(n) {
+        position: absolute;
+    }
+
+    li:nth-child(1) {
+        top: 0;
+        left: 0;
+        width: 100vw;
+        height: 71.76vh;
+    }
+
+    li:nth-child(2) {
+        top: 71.76vh;
+        left: 0;
+        width: 54.63vw;
+        height: 14.4vh;
+    }
+
+    li:nth-child(3) {
+        top: 71.76vh;
+        left: 54.63vw;
+        width: 45.37vw;
+        height: 28.24vh;
+    }
+
+    li:nth-child(4) {
+        top: 86.16vh;
+        left: 0;
+        width: 54.63vw;
+        height: 13.84vh;
+    }
+
+    .graffiti1 aside:nth-child(1) {
+        height: 28.2%;
+    }
+
+    .graffiti1 a {
+        height: 44.35%;
+    }
+
+    .graffiti1 aside:nth-child(3) {
+        height: 27.45%;
+    }
+
+    .graffiti2 aside:nth-child(1) {
+        height: 36.34%;
+    }
+
+    .graffiti2 a {
+        height: 28.29%;
+    }
+
+    .graffiti2 aside:nth-child(3) {
+        height: 35.37%;
+    }
+
+    .drawing1 aside:nth-child(1) {
+        height: 32.45%;
+    }
+
+    .drawing1 a {
+        height: 35.79%;
+    }
+
+    .drawing1 aside:nth-child(3) {
+        height: 31.76%;
+    }
+
+    .drawing2 aside:nth-child(1) {
+        height: 32.45%;
+    }
+
+    .drawing2 a {
+        height: 34.95%;
+    }
+
+    .drawing2 aside:nth-child(3) {
+        height: 32.6%;
+    }
+
+    .lettering1,
+    .lettering2 {
+        flex-direction: row;
+    }
+
+    .lettering1 aside,
+    .lettering1 a,
+    .lettering2 aside,
+    .lettering2 a {
+        height: 100%;
+    }
+
+    .lettering1 aside:nth-child(1) {
+        width: 32.59%;
+    }
+
+    .lettering1 a {
+        width: 36.11%;
+    }
+
+    .lettering1 aside:nth-child(3) {
+        width: 31.3%;
+    }
+
+    .lettering2 aside:nth-child(1) {
+        width: 32.78%;
+    }
+
+    .lettering2 a {
+        width: 34.35%;
+    }
+
+    .lettering2 aside:nth-child(3) {
+        width: 32.87%;
+    }
+
+    .pig1 {
+        top: 3.66vh;
+        left: 6.48vw;
+        width: 87.5vw;
+        height: 92.59vh;
+    }
+
+    .pig1 aside:nth-child(1) {
+        height: 31.95%;
+    }
+
+    .pig1 a {
+        height: 35.95%;
+    }
+
+    .pig1 aside:nth-child(3) {
+        height: 32.1%;
+    }
+
+    .pig2 {
+        top: 4.03vh;
+        left: 6.67vw;
+        width: 87.13vw;
+        height: 92.27vh;
+    }
+
+    .pig2 aside:nth-child(1) {
+        height: 34.17%;
+    }
+
+    .pig2 a {
+        height: 31.91%;
+    }
+
+    .pig2 aside:nth-child(3) {
+        height: 33.92%;
+    }
+
+    .pig1 aside,
+    .pig1 a,
+    .pig2 aside,
+    .pig2 a {
+        width: 100%;
+    }
+}
